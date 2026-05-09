@@ -19,8 +19,6 @@ struct Article {
     int comments;
     
     // Comparator for sorting
-    // Primary: decreasing by num_comments
-    // Secondary: alphabetically decreasing by article name
     bool operator<(const Article &other) const {
         if (comments != other.comments) {
             return comments > other.comments;  // Descending by comments
